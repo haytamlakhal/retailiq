@@ -8,3 +8,6 @@ streamlit
 plotly
 scikit-learn
 xgboost
+fastapi
+uvicorn
+requests
