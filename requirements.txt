@@ -1,13 +1,7 @@
+streamlit
 pandas
-numpy
-openpyxl
-sqlalchemy
+plotly
+SQLAlchemy
 psycopg2-binary
 python-dotenv
-streamlit
-plotly
-scikit-learn
-xgboost
-fastapi
-uvicorn
-requests
+openai
